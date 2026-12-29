@@ -1,0 +1,24 @@
+{
+  "name": "refund-approval-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A scripted AI agent misreads one sentence and refunds six people. An approval step stops it.",
+  "scripts": {
+    "demo": "tsx src/demo.ts",
+    "test": "tsx --test test/*.test.ts",
+    "check": "tsc --noEmit",
+    "real": "tsx --env-file-if-exists=.env src/real.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}
